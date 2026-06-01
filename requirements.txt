@@ -1,0 +1,3 @@
+schemdraw>=0.19
+# Opcional, solo para exportar PNG de previsualización:
+# cairosvg>=2.5

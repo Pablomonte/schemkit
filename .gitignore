@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Previsualizaciones PNG (los SVG sí se versionan)
+*.png
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

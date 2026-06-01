@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schemkit"
+version = "0.1.0"
+description = "Utilidades para dibujar esquemáticos electrónicos profesionales con schemdraw"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Pablo Monte" }]
+keywords = ["schemdraw", "schematic", "electronics", "svg", "hardware", "documentation"]
+dependencies = ["schemdraw>=0.19"]
+
+[project.optional-dependencies]
+preview = ["cairosvg>=2.5"]
+
+[tool.setuptools]
+packages = ["schemkit"]
